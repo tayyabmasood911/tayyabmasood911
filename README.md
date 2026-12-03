@@ -2,7 +2,7 @@
 
 # Tayyab Masood
 
-**Cloud & DevOps Engineer — AWS · Kubernetes · Terraform · CI/CD**
+**AWS Cloud & DevOps Engineer | Terraform · CI/CD · Kubernetes · Migration · Security**
 
 I build and automate the infrastructure behind applications: cloud networks, Kubernetes deployments, Terraform modules, and delivery pipelines with security checks built in.
 
