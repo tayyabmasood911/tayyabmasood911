@@ -2,9 +2,9 @@
 
 # Tayyab Masood
 
-**AWS Cloud & DevOps Engineer | Terraform · CI/CD · Kubernetes · Migration · Security**
+**AWS Cloud & DevOps Engineer | Terraform · CI/CD · Kubernetes · Security**
 
-I build and automate the infrastructure behind applications: cloud networks, Kubernetes deployments, Terraform modules, and delivery pipelines with security checks built in.
+I build and automate cloud infrastructure: AWS networks, Kubernetes manifests and GitOps templates, Terraform modules, CI/CD pipelines, and observability stacks.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tayyabmasood911)
 [![Email](https://img.shields.io/badge/Email-tayyabmasood911%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tayyabmasood911@gmail.com)
@@ -18,36 +18,36 @@ I build and automate the infrastructure behind applications: cloud networks, Kub
 
 | Area | Tools & topics |
 | :--- | :--- |
-| **Cloud & infrastructure as code** | AWS (VPC, EKS, S3, IAM), Terraform, Ansible, Linux |
-| **Containers & delivery** | Docker, Kubernetes, Helm, GitHub Actions, GitOps, Nginx |
-| **Security & reliability** | Trivy scanning, SBOM, Cosign / SLSA signing, least-privilege IAM, Prometheus & Grafana |
-| **Application development** | Python / FastAPI, Node.js / Express, React / Next.js / TypeScript, PostgreSQL, MongoDB, Redis |
-
-<!-- CERTIFICATIONS: only list credentials you can verify publicly, and link each badge to its verification page (e.g. Credly). Unverifiable claims are a liability in a portfolio. -->
+| **Cloud & Infrastructure as Code** | AWS (VPC, EKS, S3, IAM, RDS), Terraform, OpenTofu, Crossplane, Linux |
+| **Containers & Delivery** | Docker, Kubernetes, Kustomize, Helm, Argo CD, GitHub Actions, GitLab CI |
+| **Observability & Reliability** | Prometheus, Grafana, Alertmanager, Loki, OpenTelemetry, Blackbox Exporter, Chaos Mesh |
+| **Security & Governance** | Trivy, Semgrep, Kyverno, Vault, cert-manager, SonarQube, pre-commit |
 
 ---
 
 ## Selected projects
 
-| Project | What it shows |
-| :--- | :--- |
-| 🏗️ **[aws-devops-platform-engineering-hub](https://github.com/tayyabmasood911/aws-devops-platform-engineering-hub)** | Enterprise AWS Platform Engineering Hub with GitOps (Argo CD), Multi-Account Terraform IaC, and Kubernetes mesh. |
-| 🚀 **[cloud-devops-cicd-blueprint](https://github.com/tayyabmasood911/cloud-devops-cicd-blueprint)** | Terraform AWS networking, Kubernetes deployment + HPA manifests, Dockerfile, and a GitHub Actions pipeline with Trivy scanning — one end-to-end delivery path. |
-| 🔏 **[cosign-slsa-container-image-signing](https://github.com/tayyabmasood911/cosign-slsa-container-image-signing)** | Signing and verifying container images with Sigstore Cosign, plus SLSA provenance scripts. |
-| ⚡ **[python-aws-cicd-pipeline](https://github.com/tayyabmasood911/python-aws-cicd-pipeline)** | A containerised Python service with an AWS CodeBuild spec, GitHub Actions CI and tests. |
-| ☸️ **[terraform-aws-eks-production-cluster](https://github.com/tayyabmasood911/terraform-aws-eks-production-cluster)** | Terraform files for an EKS cluster with managed node groups (`main.tf`, `node_group.tf`, `variables.tf`). |
-| 💻 **[modern-react-app](https://github.com/tayyabmasood911/modern-react-app)** | Next.js / TypeScript / Tailwind frontend — the application side of the stack. |
-| 📁 **[cloud-devops-portfolio](https://github.com/tayyabmasood911/cloud-devops-portfolio)** | Setup guide, profile README, and a `showcase-projects/` index of the infrastructure work. |
+These seven repositories connect into one end-to-end DevOps workflow — from AWS networking and Kubernetes infrastructure to app delivery and monitoring:
 
-> These repositories showcase production-pattern architecture blueprints, modular IaC modules, and automated delivery pipelines built to industry best practices.
+| Layer | Repository | What is inside |
+| :--- | :--- | :--- |
+| **1. Network** | **[terraform-aws-production-vpc](https://github.com/tayyabmasood911/terraform-aws-production-vpc)** | Multi-AZ VPC Terraform module with public/private subnets, IGW, NAT gateways, route tables, flow logs, gateway endpoints, remote-state example, and `examples/complete/`. |
+| **2. Cluster** | **[terraform-aws-eks-production-cluster](https://github.com/tayyabmasood911/terraform-aws-eks-production-cluster)** | AWS EKS Terraform module with IAM roles, KMS encryption, OIDC/IRSA provider, managed node group, add-ons, and example wiring from the VPC module. |
+| **3. Workloads** | **[kubernetes-microservices-manifests](https://github.com/tayyabmasood911/kubernetes-microservices-manifests)** | Kustomize `base` and `dev`/`staging`/`production` overlays with Deployment, Service, Ingress, HPA, PDB, ResourceQuota, probes, security context, and NetworkPolicy. |
+| **4. GitOps** | **[argocd-gitops-multienv-template](https://github.com/tayyabmasood911/argocd-gitops-multienv-template)** | Argo CD `ApplicationSet` and `AppProject` with a Helm chart and environment values for `dev`, `staging`, and `production`. |
+| **5. CI/CD Blueprint** | **[cloud-devops-cicd-blueprint](https://github.com/tayyabmasood911/cloud-devops-cicd-blueprint)** | Sample Python web app with tests, multi-stage Dockerfile, Terraform networking, K8s manifests, and GitHub Actions CI/CD workflow. |
+| **6. Monitoring** | **[prometheus-grafana-monitoring-stack](https://github.com/tayyabmasood911/prometheus-grafana-monitoring-stack)** | Docker Compose stack with Prometheus, Grafana (auto-provisioned datasource & dashboard), Alertmanager, node-exporter, cAdvisor, and alert rules. |
+| **7. App Pipeline** | **[python-aws-cicd-pipeline](https://github.com/tayyabmasood911/python-aws-cicd-pipeline)** | Flask app served with gunicorn, pytest suite, Dockerfile, Kubernetes manifests, GitHub Actions CI, and parameterized AWS CodeBuild config. |
+
+See **[cloud-devops-portfolio](https://github.com/tayyabmasood911/cloud-devops-portfolio)** for a curated index of these core repositories.
 
 ---
 
 ## Currently
 
-- 🔧 Deepening Kubernetes security and supply-chain work (image signing, SBOM, policy as code).
-- 📝 Turning each reference project into a short technical write-up with an architecture diagram.
-- 💬 **Open to** Cloud / DevOps / Platform engineering roles and freelance infrastructure work.
+- Refining validation checks (Terraform `validate`, `helm lint`, `kustomize`, `kyverno test`, `pytest`) across public repositories.
+- Keeping public repos focused on cloud, Kubernetes, IaC, CI/CD, security, and observability.
+- **Open to** Cloud, DevOps, and Platform Engineering roles and freelance infrastructure work.
 
 ---
 
@@ -55,5 +55,3 @@ I build and automate the infrastructure behind applications: cloud networks, Kub
 
 The fastest way to reach me is **email**: [tayyabmasood911@gmail.com](mailto:tayyabmasood911@gmail.com)
 You can also connect on [LinkedIn](https://www.linkedin.com/in/tayyabmasood911) or view my services on [Fiverr](https://www.fiverr.com/tayyabmasood212).
-
-<!-- Replace the three links above with your current, working URLs. A single broken contact link loses the opportunity. -->
